@@ -14,7 +14,7 @@ result = """
 """
 print(result+"\n\t\t\t[ Made By Moise ]")
 try:
-	host=input ("\nEntrer le site dont vous voulez connaitre l'addresse ip\n>>>> ")
+	host=input ("\nEntrer le domaine dont vous voulez connaitre l'addresse ip\n>>>> ")
 	ip=socket.gethostbyname(host)
 	print ("L'adresse IP est : "+ip)
 except KeyboardInterrupt:
